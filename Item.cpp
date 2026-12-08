@@ -32,7 +32,7 @@ void Food::print(ostream& out) const{
 //Converts Food data into a single line for file saving
 string Food::toCSV() const{
     //Joins all Food Values with commas
-    return "FOOD," + to_string(id) + "," + name + "," + to_string(price) + "," +(spicy ? "1" : 0);
+    return "FOOD," + to_string(id) + "," + name + "," + to_string(price) + "," +(spicy ? "1" : "0");
 }
 
 //Derived Class 2: Drink Implementation
@@ -55,5 +55,5 @@ void Drink::print(ostream& out) const{
 //Converts Drink data into a single line for file saving
 string Drink::toCSV() const{
     //Joins all Drink Values with commas
-    return "DRINK," + to_string(id) + "," + name + "," + to_string(price) + "," +(isLarge ? "1" : 0);
+    return "DRINK," + to_string(id) + "," + name + "," + to_string(price) + "," +(isLarge ? "1" : "0");
 }
